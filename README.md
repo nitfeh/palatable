@@ -45,3 +45,9 @@ We are currently supporting text formatted courses and schedules tables. CSV sup
 
 ## References
 This package is an implementation of the algorithm presented in the paper: [A New Exam Scheduling Algorithm Using Graph Coloring](https://www.researchgate.net/publication/220413840_A_New_Exam_Scheduling_Algorithm_Using_Graph_Coloring_) by [Mohammad Malkawi](https://www.researchgate.net/profile/Mohammad-Malkawi?_sg%5B0%5D=TEcNNzOft5bBstNFqBqpYNwlD33_i9hbPHM_VdM0ejEl9yLb0r3YiUfqNtuxs_Y_uhAnkis.hSKhfAlXAl3NayTteLeLyY8t6RSx4OY5b15bypYXrJ3un9Ua903F6jrnI7jd0JeCZ67_0fPe98qwQFfo3CHCCg&_sg%5B1%5D=S4XZH5xnJVzEZyFwfdiGPXYnO8827e3_7iQA-5Oslvj7kvxED8NPQBvgVdTnw2ZP_ntRNds.wtaWc_JUa6TzSo4B6VynSf39MvaGXV2dvYT6cXE2Lgmm9gJ95GS9FPHvt43RTIR5WjJU7XUw52NZlV_QmVvgvg), [Mohammad Al-Haj Hassan](https://www.researchgate.net/scientific-contributions/Mohammad-Al-Haj-Hassan-70934694?_sg%5B0%5D=TEcNNzOft5bBstNFqBqpYNwlD33_i9hbPHM_VdM0ejEl9yLb0r3YiUfqNtuxs_Y_uhAnkis.hSKhfAlXAl3NayTteLeLyY8t6RSx4OY5b15bypYXrJ3un9Ua903F6jrnI7jd0JeCZ67_0fPe98qwQFfo3CHCCg&_sg%5B1%5D=S4XZH5xnJVzEZyFwfdiGPXYnO8827e3_7iQA-5Oslvj7kvxED8NPQBvgVdTnw2ZP_ntRNds.wtaWc_JUa6TzSo4B6VynSf39MvaGXV2dvYT6cXE2Lgmm9gJ95GS9FPHvt43RTIR5WjJU7XUw52NZlV_QmVvgvg), and [Osama Al-Haj Hassan](https://www.researchgate.net/profile/Osama-Al-Haj-Hassan?_sg%5B0%5D=TEcNNzOft5bBstNFqBqpYNwlD33_i9hbPHM_VdM0ejEl9yLb0r3YiUfqNtuxs_Y_uhAnkis.hSKhfAlXAl3NayTteLeLyY8t6RSx4OY5b15bypYXrJ3un9Ua903F6jrnI7jd0JeCZ67_0fPe98qwQFfo3CHCCg&_sg%5B1%5D=S4XZH5xnJVzEZyFwfdiGPXYnO8827e3_7iQA-5Oslvj7kvxED8NPQBvgVdTnw2ZP_ntRNds.wtaWc_JUa6TzSo4B6VynSf39MvaGXV2dvYT6cXE2Lgmm9gJ95GS9FPHvt43RTIR5WjJU7XUw52NZlV_QmVvgvg).
+
+## License
+
+Copyright (C) 2022 Ahmed Jazzar
+
+[GPL-3.0](LICENSE)
