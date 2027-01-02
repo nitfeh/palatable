@@ -1,27 +1,28 @@
 categories:
   - title: "Breaking Changes"
-    labels:
-      - "breaking"
+    when:
+      label: "breaking"
   - title: "Major Changes"
-    labels:
-      - "major"
+    when:
+      label: "major"
   - title: "Minor Changes"
-    labels:
-      - "enhancement"
+    when:
+      label: "enhancement"
   - title: "Bugfixes"
-    labels:
-      - "bug"
+    when:
+      label: "bug"
   - title: "Removals"
-    labels:
-      - "removed"
+    when:
+      label: "removed"
   - title: "Documentation updates"
-    labels:
-      - "docs"
-
-exclude-labels:
-  - "skip-changelog"
-  - "update"
-  - "project infrastructure"
+    when:
+      label: "docs"
+  - type: pre-exclude
+    when:
+      labels:
+        - "skip-changelog"
+        - "update"
+        - "project infrastructure"
 
 template: |
   ## Changes
