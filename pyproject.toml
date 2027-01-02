@@ -54,7 +54,16 @@ xfail_strict = true
 [tool.ruff]
 line-length = 88
 # The 0.1.2 engine, kept as it was until the new one replaces it.
-extend-exclude = ["palatable/*.py"]
+extend-exclude = [
+    "palatable/color.py",
+    "palatable/course.py",
+    "palatable/graph.py",
+    "palatable/graphbuilder.py",
+    "palatable/graphpainter.py",
+    "palatable/helpers.py",
+    "palatable/scheduler.py",
+    "palatable/student.py",
+]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "S", "C90"]
