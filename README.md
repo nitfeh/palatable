@@ -50,4 +50,4 @@ This package is an implementation of the algorithm presented in the paper: [A Ne
 
 Copyright (C) 2022 Ahmed Jazzar
 
-[GPL-3.0](LICENSE)
+[GPL-3.0-only](LICENSE)

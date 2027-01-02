@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "palatable"
+version = "0.1.2"
+description = "Fast, reliable exams scheduler"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "Ahmed Jazzar", email = "me@ahmedjazzar.com" }]
+requires-python = ">=3.11"
+dependencies = ["Faker==13.11.1", "tabulate==0.8.9"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Software Development",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamjazzar/palatable"
+
+[project.scripts]
+palatable = "palatable.scheduler:main"
+
+[dependency-groups]
+dev = [
+    "ddt>=1.7",
+    "pytest>=9",
+    "pytest-xdist>=3.9.0",
+    "ruff>=0.17",
+]
+
+# hatchling knows .gitignore but not .git/info/exclude: name what ships, so private files never do.
+[tool.hatch.build.targets.sdist]
+only-include = ["palatable", "README.md", "LICENSE", "pyproject.toml"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["palatable"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--strict-markers", "--strict-config"]
+xfail_strict = true
+
+[tool.ruff]
+line-length = 88
+# The 0.1.2 engine, kept as it was until the new one replaces it.
+extend-exclude = ["palatable/*.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "S", "C90"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S311"]
