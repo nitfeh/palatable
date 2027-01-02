@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 from typing import Literal
 
-Source = Literal["enrolments", "courses", "days"]
+Source = Literal["enrolments", "courses", "days", "rules"]
 
 TEXTS = {
     # Errors in either list
@@ -35,6 +35,10 @@ TEXTS = {
     "last_or_days": "give the last date or the number of days, one of them",
     "last_before_first": "the last date, {value}, is before the first",
     "no_days_left": "every date is left out",
+    # Errors in the rules
+    "bad_hall_limit": "the number of halls is {value}, not a whole number from 1",
+    "bad_day_limit": "the most exams in a day is {value}, not a whole number from 1",
+    "blocked_outside": "the blocked slot, day {value}, is outside the exam days",
     # Notices
     "old_format": "read as a list separated by spaces, so an ID with a space in it "
     "counts as two",
